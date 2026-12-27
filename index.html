@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SEG AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <input type="radio" name="theme" id="dark" class="hide" checked>
+    <input type="radio" name="theme" id="light" class="hide">
+    <input type="checkbox" id="menu" class="hide">
+    <div class="app">
+        <aside>
+            <a class="brand" href="#home"><i class="orb"></i>SEG</a>
+            <a href="#home">＋ New chat</a>
+            <a href="#history">⌕ Search chats</a>
+            <a href="#gpts">◇ Explore GPTs</a>
+            <a href="#projects">▣ Projects</a>
+            <a href="#library">▤ Library</a>
+            <a href="#workflow">⇄ Workflow explorer</a>
+            <small>Recent</small>
+            <a href="#general">Planning a study week</a>
+            <a href="#code">Fix a Python loop</a>
+            <a href="#image">What’s in this photo?</a>
+            <a href="#docs">Summarize a report</a>
+            <a href="#tech">How HTTPS works</a>
+            <div class="foot">
+                <a href="#settings">⚙ Settings</a>
+                <a href="#settings"><b class="avatar">A</b>SEG BOSE</a>
+            </div>
+        </aside>
+        <label for="menu" class="shade" aria-label="Close menu"></label>
+        <main>
+            <header>
+                <label for="menu" class="icon" aria-label="Toggle sidebar">☰</label>
+                <span>SEG AI</span>
+                <a href="#voice">🎙 Voice</a>
+                <label for="light" class="icon to-light" aria-label="Light theme">☀</label>
+                <label for="dark" class="icon to-dark" aria-label="Dark theme">☾</label>
+            </header>
+            <div class="stage">
+
+                <section id="general" class="screen">
+                    <div class="thread">
+                        <p class="me">How should I plan a week of exam study?</p>
+                        <div class="ai">
+                            <h3>A simple five-day plan</h3>
+                            <ol>
+                                <li><b>Day 1:</b> list topics and rank the weak ones.</li>
+                                <li><b>Days 2–4:</b> practise two weak topics daily.</li>
+                                <li><b>Day 5:</b> take a timed mock test.</li>
+                            </ol>
+                            <blockquote>Test yourself instead of only rereading.</blockquote>
+                            <div class="acts"><button>⧉ Copy</button><button>↻ Regenerate</button></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="code" class="screen">
+                    <div class="thread">
+                        <p class="me">My loop skips the last item. <code>range(len(a) - 1)</code></p>
+                        <div class="ai">
+                            <p><code>range</code> already stops before its end value, so remove the <code>- 1</code>.</p>
+                            <figure>
+                                <figcaption>Python <button>⧉ Copy code</button></figcaption>
+                                <pre><em>for</em> item <em>in</em> items:
+    <em>print</em>(item)</pre></figure>
+                            <div class="acts"><button>⧉ Copy</button><button>↻ Regenerate</button></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="image" class="screen">
+                    <div class="thread">
+                        <div class="me">
+                            <div class="art" role="img" aria-label="Sample landscape"></div>What’s in this image?</div>
+                        <div class="ai">
+                            <p>A landscape illustration with:</p>
+                            <ul>
+                                <li>a low, warm sun</li>
+                                <li>layered green hills</li>
+                                <li>a clear gradient sky</li>
+                            </ul>
+                            <div class="acts"><button>⧉ Copy</button><button>↻ Regenerate</button></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="docs" class="screen">
+                    <div class="thread">
+                        <div class="me"><span class="file">▤ quarterly-report.pdf, 12 pages</span>Summarize the key points.</div>
+                        <div class="ai">
+                            <h3>Summary (sample)</h3>
+                            <ul>
+                                <li>Sign-ups grew over the quarter.</li>
+                                <li>Support wait times need work.</li>
+                                <li>Next step: simplify onboarding.</li>
+                            </ul>
+                            <div class="acts"><button>⧉ Copy</button><button>↻ Regenerate</button></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="tech" class="screen">
+                    <div class="thread">
+                        <p class="me">Explain how HTTPS works.</p>
+                        <div class="ai">
+                            <p>HTTPS is HTTP sent through an encrypted <b>TLS</b> connection.</p>
+                            <ol>
+                                <li>The server presents a certificate.</li>
+                                <li>The browser verifies it.</li>
+                                <li>Both agree on session keys.</li>
+                                <li>Data travels encrypted.</li>
+                            </ol>
+                            <div class="acts"><button>⧉ Copy</button><button>↻ Regenerate</button></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="search" class="screen">
+                    <div class="thread">
+                        <p class="me">Search the web for CSS container queries.</p>
+                        <div class="ai"><span class="file">◎ Web search (demo)</span>
+                            <p>Container queries style an element by the size of its parent, not the screen.</p>
+                            <p class="chips"><span>Source: MDN</span><span>Source: W3C</span></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="data" class="screen">
+                    <div class="thread">
+                        <div class="me"><span class="file">▦ sales.csv</span>Chart sales by month.</div>
+                        <div class="ai">
+                            <p>Sample data: March is the highest month.</p>
+                            <div class="bars"><i style="--h:40%">Jan</i><i style="--h:65%">Feb</i><i style="--h:95%">Mar</i><i style="--h:70%">Apr</i></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="create" class="screen">
+                    <div class="thread">
+                        <p class="me">Create an image of hills at sunrise.</p>
+                        <div class="ai">
+                            <div class="art big" role="img" aria-label="Sample generated art"></div>
+                            <p>Sample artwork, drawn in CSS.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="voice" class="screen center">
+                    <div class="voice"></div>
+                    <h2>Voice mode preview</h2>
+                    <p>The microphone is not active.</p>
+                    <a class="pill" href="#home">✕ End</a>
+                </section>
+
+                <section id="gpts" class="screen page">
+                    <h2>Explore GPTs</h2>
+                    <div class="grid"><a href="#code"><b>Code Mentor</b>Debug and learn</a><a href="#data"><b>Data Analyst</b>Tables and charts</a><a href="#create"><b>Image Studio</b>Create artwork</a><a href="#search"><b>Researcher</b>Search the web</a></div>
+                </section>
+
+                <section id="projects" class="screen page">
+                    <h2>Projects</h2>
+                    <div class="grid"><a href="#general"><b>Exam prep</b>1 chat</a><a href="#code"><b>Python practice</b>1 chat</a><a href="#docs"><b>Reports</b>1 file</a></div>
+                </section>
+
+                <section id="library" class="screen page">
+                    <h2>Library</h2>
+                    <div class="grid"><a href="#create"><span class="art"></span>Sunrise hills</a><a href="#docs"><b>quarterly-report.pdf</b>Document</a><a href="#data"><b>sales.csv</b>Spreadsheet</a></div>
+                </section>
+
+                <section id="history" class="screen page">
+                    <h2>Chat history</h2>
+                    <input type="search" placeholder="Search chats (visual only)" aria-label="Search chats">
+                    <a class="row" href="#general">Planning a study week</a>
+                    <a class="row" href="#code">Fix a Python loop</a>
+                    <a class="row" href="#image">What’s in this photo?</a>
+                    <a class="row" href="#docs">Summarize a report</a>
+                    <a class="row" href="#tech">How HTTPS works</a>
+                </section>
+
+                <section id="settings" class="screen page">
+                    <h2>Settings</h2>
+                    <div class="tabs">
+                        <input type="radio" name="s" id="s1" checked><label for="s1">Profile</label>
+                        <input type="radio" name="s" id="s2"><label for="s2">Appearance</label>
+                        <input type="radio" name="s" id="s3"><label for="s3">Language</label>
+                        <input type="radio" name="s" id="s4"><label for="s4">Privacy</label>
+                        <div class="panel"><b class="avatar">B</b>
+                            <h3>Bose</h3>
+                            <p>s.bose1705@gmail.com</p><a href="#history">View chat history</a></div>
+                        <div class="panel">
+                            <p>Theme</p><label class="pill" for="dark">☾ Dark</label> <label class="pill" for="light">☀ Light</label></div>
+                        <div class="panel"><label>Display language <select><option>English</option><option>Nederlands</option><option>தமிழ்</option><option>हिन्दी</option></select></label>
+                            <p>Preview only; text stays in English.</p>
+                        </div>
+                        <div class="panel"><label class="row">Save chat history <input type="checkbox" checked></label><label class="row">Use chats to improve the model <input type="checkbox"></label>
+                            <p>Visual controls; nothing is stored.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="workflow" class="screen page">
+                    <h2>Workflow explorer</h2>
+                    <div class="tabs">
+                        <input type="radio" name="w" id="w1" checked><label for="w1">1 User input</label>
+                        <input type="radio" name="w" id="w2"><label for="w2">2 Processing</label>
+                        <input type="radio" name="w" id="w3"><label for="w3">3 Context</label>
+                        <input type="radio" name="w" id="w4"><label for="w4">4 AI model</label>
+                        <input type="radio" name="w" id="w5"><label for="w5">5 Tools</label>
+                        <input type="radio" name="w" id="w6"><label for="w6">6 Generation</label>
+                        <input type="radio" name="w" id="w7"><label for="w7">7 Display</label>
+                        <div class="panel">
+                            <h3>User input</h3>
+                            <p>You type, speak or attach a file.</p>
+                        </div>
+                        <div class="panel">
+                            <h3>Input processing</h3>
+                            <p>Speech and files are converted into a form the model can read.</p>
+                        </div>
+                        <div class="panel">
+                            <h3>Context preparation</h3>
+                            <p>Instructions, earlier messages and file content are combined.</p>
+                        </div>
+                        <div class="panel">
+                            <h3>AI model</h3>
+                            <p>The model reads the context and decides how to answer.</p>
+                        </div>
+                        <div class="panel">
+                            <h3>Tool processing</h3>
+                            <p>If needed, search or code runs and returns results to the model.</p>
+                        </div>
+                        <div class="panel">
+                            <h3>Response generation</h3>
+                            <p>The model writes the answer piece by piece.</p>
+                        </div>
+                        <div class="panel">
+                            <h3>Display response</h3>
+                            <p>The app formats text, code and images in the chat.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="home" class="screen center">
+                    <i class="orb large"></i>
+                    <h1>Good to see you, Bose. What shall we work on?</h1>
+                    <div class="chips"><a href="#general">Plan my study week</a><a href="#code">Debug my code</a><a href="#image">Analyze an image</a><a href="#docs">Summarize a file</a><a href="#tech">Explain HTTPS</a></div>
+                </section>
+            </div>
+
+            <div class="composer">
+                <details>
+                    <summary aria-label="Attach">＋</summary>
+                    <nav><a href="#image">Upload image</a><a href="#docs">Upload file</a><a href="#search">Web search</a><a href="#data">Data analysis</a><a href="#code">Code help</a><a href="#create">Create image</a></nav>
+                </details>
+                <textarea rows="1" placeholder="Message Nova" aria-label="Message"></textarea>
+                <a class="icon" href="#voice" aria-label="Voice input">🎙</a>
+                <button class="send" aria-label="Send (visual only)">↑</button>
+            </div>
+            <p class="note">Interface demo. Replies are pre-written samples.</p>
+        </main>
+    </div>
+</body>
+
+</html>
